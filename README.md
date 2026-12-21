@@ -9,13 +9,13 @@ Open `index.html` in a browser. No build step is required.
 - Responsive student dashboard
 - Spanish / English interface toggle
 - Five study categories: General Knowledge, Air Brakes, Combination Vehicles, Pre-Trip Inspection, Road Safety & Regulations
-- Interactive sample quizzes with explanations and immediate feedback
-- Timed mixed practice exam (20-minute limit, up to 20 questions)
+- Interactive bilingual quizzes with explanations and immediate feedback
+- Timed mixed practice exam (20-minute limit, up to 20 randomly selected questions)
 - Question-bank counter reflects the questions currently included
 - Local progress and incorrect-answer review using browser storage
 
 ## Important content note
-The current repository contains 300 bilingual practice questions. It is **not yet a 300-question exam bank** and does not claim that questions appeared on a prior official exam. Review every item against the current CDL manual for the learner's state before commercial release.
+The current repository contains **300 original bilingual practice questions**. The questions do not claim to have appeared on prior official exams. Review every item against the current CDL manual for the learner's state before commercial release.
 
 ## Production work still needed
 - Professional review of all 300 bilingual questions against current state CDL manuals
@@ -28,7 +28,7 @@ This is a study aid, not an official DMV or FMCSA product.
 
 ## Current question bank status
 
-The app currently includes **105 original bilingual practice questions** across General Knowledge, Air Brakes, Combination Vehicles, and Pre-Trip Inspection. The planned 300-question target has been reached in this prototype. Questions are study material aligned to CDL topics, not claimed to be actual past exam questions. State manuals and testing requirements can vary; learners should check their state's current CDL manual.
+The app currently includes **300 original bilingual practice questions** across five categories. The planned 300-question target has been reached in this prototype. Questions are study material aligned to CDL topics, not claimed to be actual past exam questions. State manuals and testing requirements can vary; learners should check their state's current CDL manual.
 
 ## Reference material
 - FMCSA, [CDL Manual directory](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/cdl-manual): directs applicants to the CDL manual issued by their state.
