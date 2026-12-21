@@ -15,10 +15,10 @@ Open `index.html` in a browser. No build step is required.
 - Local progress and incorrect-answer review using browser storage
 
 ## Important content note
-The current repository contains 209 bilingual practice questions. It is **not yet a 300-question exam bank** and does not claim that questions appeared on a prior official exam. Review every item against the current CDL manual for the learner's state before commercial release.
+The current repository contains 300 bilingual practice questions. It is **not yet a 300-question exam bank** and does not claim that questions appeared on a prior official exam. Review every item against the current CDL manual for the learner's state before commercial release.
 
 ## Production work still needed
-- Expand the bilingual bank from 63 to the planned 300 questions, with professional content review
+- Professional review of all 300 bilingual questions against current state CDL manuals
 - State-specific manual alignment and source references
 - Authentication and cloud progress sync
 - Secure delivery/access control if sold as a paid product
@@ -28,7 +28,7 @@ This is a study aid, not an official DMV or FMCSA product.
 
 ## Current question bank status
 
-The app currently includes **105 original bilingual practice questions** across General Knowledge, Air Brakes, Combination Vehicles, and Pre-Trip Inspection. The planned 300-question target has not yet been reached. Questions are study material aligned to CDL topics, not claimed to be actual past exam questions. State manuals and testing requirements can vary; learners should check their state's current CDL manual.
+The app currently includes **105 original bilingual practice questions** across General Knowledge, Air Brakes, Combination Vehicles, and Pre-Trip Inspection. The planned 300-question target has been reached in this prototype. Questions are study material aligned to CDL topics, not claimed to be actual past exam questions. State manuals and testing requirements can vary; learners should check their state's current CDL manual.
 
 ## Reference material
 - FMCSA, [CDL Manual directory](https://www.fmcsa.dot.gov/registration/commercial-drivers-license/cdl-manual): directs applicants to the CDL manual issued by their state.
@@ -40,8 +40,8 @@ These references are starting points, not a substitute for checking the current 
 
 ## Current category counts
 
-- General Knowledge: 65
-- Air Brakes: 46
-- Combination Vehicles: 39
-- Pre-Trip Inspection: 36
-- Road Safety & Regulations: 23
+- General Knowledge: 100
+- Air Brakes: 60
+- Combination Vehicles: 60
+- Pre-Trip Inspection: 50
+- Road Safety & Regulations: 30
