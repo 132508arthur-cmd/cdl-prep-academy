@@ -15,7 +15,7 @@ Open `index.html` in a browser. No build step is required.
 - Local progress and incorrect-answer review using browser storage
 
 ## Important content note
-The current repository contains 105 bilingual practice questions. It is **not yet a 300-question exam bank** and does not claim that questions appeared on a prior official exam. Review every item against the current CDL manual for the learner's state before commercial release.
+The current repository contains 130 bilingual practice questions. It is **not yet a 300-question exam bank** and does not claim that questions appeared on a prior official exam. Review every item against the current CDL manual for the learner's state before commercial release.
 
 ## Production work still needed
 - Expand the bilingual bank from 63 to the planned 300 questions, with professional content review
@@ -40,8 +40,8 @@ These references are starting points, not a substitute for checking the current 
 
 ## Current category counts
 
-- General Knowledge: 25
-- Air Brakes: 25
-- Combination Vehicles: 23
-- Pre-Trip Inspection: 23
-- Road Safety & Regulations: 9
+- General Knowledge: 33
+- Air Brakes: 30
+- Combination Vehicles: 27
+- Pre-Trip Inspection: 27
+- Road Safety & Regulations: 13
