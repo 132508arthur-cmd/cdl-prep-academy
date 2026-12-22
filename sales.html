@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1929">
+<!-- Start the funnel at the quiz when visitors open the regular sales URL. The quiz can still send completed visitors back here. -->
+<script>
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  if (params.get('from') !== 'quiz') {
+    var query = window.location.search || '';
+    window.location.replace('quiz.html' + query);
+  }
+})();
+</script>
 <title>CDL Prep Academy | Get Ready for Your CDL Knowledge Tests</title>
 <meta name="description" content="Build your CDL knowledge with bilingual English and Spanish practice questions, topic-based study modules, and a timed practice exam.">
 <!-- Meta Pixel -->
