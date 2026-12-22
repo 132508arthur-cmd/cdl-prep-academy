@@ -57,8 +57,8 @@ src="https://www.facebook.com/tr?id=1793326498531622&ev=PageView&noscript=1"
 <div class="mobilecta"><a class="btn" href="https://pay.cakto.com.br/re659qq_1453144?sck=pagina-de-vendas" data-en="GET STARTED →" data-es="EMPEZAR →">GET STARTED →</a></div>
 <script>
 document.querySelectorAll('a[href^="https://pay.cakto.com.br/"]').forEach(link=>{link.addEventListener('click',()=>{if(typeof fbq==='function')fbq('track','InitiateCheckout')})});
-let currentLang='en';const toggle=document.getElementById('languageToggle');
-function setLang(next){currentLang=next;document.documentElement.lang=next;document.querySelectorAll('[data-en]').forEach(el=>{const value=el.dataset[next];if(value!==undefined)el.innerHTML=value});if(toggle)toggle.textContent=next==='en'?'ESPAÑOL':'ENGLISH';}
+let currentLang='en';const toggle=document.getElementById('languageToggle');let quizBridgeCopy=null;
+function setLang(next){currentLang=next;document.documentElement.lang=next;document.querySelectorAll('[data-en]').forEach(el=>{const value=el.dataset[next];if(value!==undefined)el.innerHTML=value});if(toggle)toggle.textContent=next==='en'?'ESPAÑOL':'ENGLISH';if(quizBridgeCopy){const goal=params.get('goal');const chosen=quizBridgeCopy[next][goal]||quizBridgeCopy[next].unsure;document.getElementById('bridgeTitle').textContent=chosen[0];document.getElementById('bridgeText').textContent=chosen[1];}}
 const params=new URLSearchParams(location.search);
 if(params.get('from')==='quiz'){
  const bridge=document.getElementById('quizBridge');bridge.hidden=false;
@@ -77,7 +77,7 @@ if(params.get('from')==='quiz'){
    unsure:['Estás listo para explorar tu siguiente paso. Organiza mejor tu preparación para la CDL.','Dijiste que todavía estás buscando por dónde empezar. Comienza con temas claros y practica a tu propio ritmo.']
   }
  };
- const lang=params.get('lang')==='es'?'es':'en';const chosen=copy[lang][goal]||copy[lang].unsure;
+ quizBridgeCopy=copy;const lang=params.get('lang')==='es'?'es':'en';const chosen=copy[lang][goal]||copy[lang].unsure;
  document.getElementById('bridgeTitle').textContent=chosen[0];document.getElementById('bridgeText').textContent=chosen[1];
  setLang(lang);
 }
